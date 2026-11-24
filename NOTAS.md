@@ -1,5 +1,10 @@
 # Notas de cada versão
 
+## 0.7.3 (24/11/2026)
+
+### Correções
+- **RM de corpo inteiro:** quando o aparelho grava várias regiões (cabeça, tórax, abdome, pelve, coxas) numa mesma série, as imagens agora rolam uma região de cada vez, da cabeça aos pés. Antes, a série alternava um corte de cada região.
+
 ## 0.7.2 (18/11/2026)
 
 ### Correções

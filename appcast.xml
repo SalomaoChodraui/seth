@@ -4,6 +4,19 @@
     <title>Seth</title>
     <!-- items -->
     <item>
+      <title>Seth 0.7.3</title>
+      <pubDate>Tue, 24 Nov 2026 16:57:00 +0000</pubDate>
+      <sparkle:version>202611241355</sparkle:version>
+      <sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Seth 0.7.3</h3>
+<h3>Correções</h3>
+<ul>
+<li><b>RM de corpo inteiro:</b> quando o aparelho grava várias regiões (cabeça, tórax, abdome, pelve, coxas) numa mesma série, as imagens agora rolam uma região de cada vez, da cabeça aos pés. Antes, a série alternava um corte de cada região.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/SalomaoChodraui/seth/releases/download/v0.7.3/Seth-0.7.3.zip" type="application/octet-stream" sparkle:edSignature="L3kXUf+EUla1OKPcLMWJyYSZ+gi3C2LCE3UFDHByHhsKe0sQUMYipokEH9WNlNq+sVs1t2BVxJO2okUnJtw2CQ==" length="13306599"/>
+    </item>
+    <item>
       <title>Seth 0.7.2</title>
       <pubDate>Wed, 18 Nov 2026 22:43:49 +0000</pubDate>
       <sparkle:version>202611181942</sparkle:version>

@@ -1,5 +1,15 @@
 # Notas de cada versão
 
+## 0.8.0 (12/12/2026)
+
+### Novidades
+- **Biblioteca no iPhone:** Ajustes > iPhone ganhou a opção Compartilhar a biblioteca com o Seth do iPhone, que vem desligada. Com ela ligada, o Seth do iPhone lista os exames deste Mac e baixa os que você escolher. Funciona na mesma rede e, pelo endereço do Mac, por uma VPN como o Tailscale. O recurso depende do Seth 2.0 para iPhone, que ainda não está na App Store.
+- **Pareamento por código:** Parear um iPhone… mostra um código de seis dígitos por dois minutos. Só o iPhone que digitar o código passa a ver a biblioteca, e tudo o que trafega entre os dois vai cifrado. A mesma aba lista os iPhones pareados e remove o acesso de cada um.
+
+### Correções
+- **Sincronizar Rolagem:** ao ligar, os exames ficam travados nos cortes que estão na tela, e a marca do menu Comparar acompanha o estado. Planos reformatados rolam junto, e um exame anterior registrado mantém o corte escolhido quando outra série lidera.
+- **Exames Philips com vírgula decimal:** abrem com o brilho certo.
+
 ## 0.7.3 (24/11/2026)
 
 ### Correções

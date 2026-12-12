@@ -4,6 +4,25 @@
     <title>Seth</title>
     <!-- items -->
     <item>
+      <title>Seth 0.8.0</title>
+      <pubDate>Sat, 12 Dec 2026 17:58:40 +0000</pubDate>
+      <sparkle:version>202612121457</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Seth 0.8.0</h3>
+<h3>Novidades</h3>
+<ul>
+<li><b>Biblioteca no iPhone:</b> Ajustes > iPhone ganhou a opção Compartilhar a biblioteca com o Seth do iPhone, que vem desligada. Com ela ligada, o Seth do iPhone lista os exames deste Mac e baixa os que você escolher. Funciona na mesma rede e, pelo endereço do Mac, por uma VPN como o Tailscale. O recurso depende do Seth 2.0 para iPhone, que ainda não está na App Store.</li>
+<li><b>Pareamento por código:</b> Parear um iPhone… mostra um código de seis dígitos por dois minutos. Só o iPhone que digitar o código passa a ver a biblioteca, e tudo o que trafega entre os dois vai cifrado. A mesma aba lista os iPhones pareados e remove o acesso de cada um.</li>
+</ul>
+<h3>Correções</h3>
+<ul>
+<li><b>Sincronizar Rolagem:</b> ao ligar, os exames ficam travados nos cortes que estão na tela, e a marca do menu Comparar acompanha o estado. Planos reformatados rolam junto, e um exame anterior registrado mantém o corte escolhido quando outra série lidera.</li>
+<li><b>Exames Philips com vírgula decimal:</b> abrem com o brilho certo.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/SalomaoChodraui/seth/releases/download/v0.8.0/Seth-0.8.0.zip" type="application/octet-stream" sparkle:edSignature="3vSaEyNrqEzQGWk37StiSrqTmRp1xiChzuAnwl3MaCRDONlhrLEpnD4GWVPag1u6FjrBcrcVx3OkfU7Re2RmDw==" length="13664040"/>
+    </item>
+    <item>
       <title>Seth 0.7.3</title>
       <pubDate>Tue, 24 Nov 2026 16:57:00 +0000</pubDate>
       <sparkle:version>202611241355</sparkle:version>

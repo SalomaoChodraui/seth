@@ -1,5 +1,13 @@
 # Notas de cada versão
 
+## 0.8.1 (22/12/2026)
+
+### Novidades
+- **Janela por série:** cada série guarda a janela que você ajustou. Ao trocar de série e voltar, ou ao fechar o exame e reabrir, ela aparece como ficou. Redefinir Visualização (⌘R) volta a série para a janela do arquivo, e Abrir do Início (⌥⌘R) faz isso com todas as séries do exame.
+
+### Correções
+- **Mesmo exame em duas janelas do Seth:** uma medida feita em uma aparece na hora na outra, e o mesmo vale para lesões, rótulos da coluna, checklist e imagens vistas. Antes, a última janela a salvar podia apagar as medidas feitas na outra.
+
 ## 0.8.0 (12/12/2026)
 
 ### Novidades

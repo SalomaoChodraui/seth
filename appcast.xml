@@ -4,6 +4,23 @@
     <title>Seth</title>
     <!-- items -->
     <item>
+      <title>Seth 0.8.1</title>
+      <pubDate>Tue, 22 Dec 2026 16:48:04 +0000</pubDate>
+      <sparkle:version>202612221346</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Seth 0.8.1</h3>
+<h3>Novidades</h3>
+<ul>
+<li><b>Janela por série:</b> cada série guarda a janela que você ajustou. Ao trocar de série e voltar, ou ao fechar o exame e reabrir, ela aparece como ficou. Redefinir Visualização (⌘R) volta a série para a janela do arquivo, e Abrir do Início (⌥⌘R) faz isso com todas as séries do exame.</li>
+</ul>
+<h3>Correções</h3>
+<ul>
+<li><b>Mesmo exame em duas janelas do Seth:</b> uma medida feita em uma aparece na hora na outra, e o mesmo vale para lesões, rótulos da coluna, checklist e imagens vistas. Antes, a última janela a salvar podia apagar as medidas feitas na outra.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/SalomaoChodraui/seth/releases/download/v0.8.1/Seth-0.8.1.zip" type="application/octet-stream" sparkle:edSignature="tnS4AnF9UgzwhRk25iN6E+zOpYHnpakD1t0EHXpPQOqlTHZ+E46+1ymENxBR8S1H1F1WUnqatgjb2hDD1jddCQ==" length="13777551"/>
+    </item>
+    <item>
       <title>Seth 0.8.0</title>
       <pubDate>Sat, 12 Dec 2026 17:58:40 +0000</pubDate>
       <sparkle:version>202612121457</sparkle:version>

@@ -1,5 +1,12 @@
 # Notas de cada versão
 
+## 0.8.2 (23/12/2026)
+
+### Correções
+- **Pareamento com o iPhone:** o código de seis dígitos não passa mais pela rede. O Mac e o iPhone provam um ao outro que o conhecem, e quem interceptar a conexão não consegue parear. Um código errado faz o Mac mostrar outro, e depois de cinco tentativas o pareamento fecha. Na 0.8.0 e na 0.8.1, alguém que interceptasse a rede durante o pareamento poderia capturar o código.
+- **Conexão com o iPhone:** cada conexão usa chaves próprias, descartadas quando ela termina. Quem gravar o tráfego e depois obtiver o segredo do pareamento não consegue abrir a gravação.
+- **iPhones já pareados:** continuam valendo depois que os dois apps são atualizados. O recurso depende do Seth 2.0 para iPhone, que ainda não está na App Store. O protocolo está descrito em [getseth.app/docs/seth-link](https://getseth.app/docs/seth-link/).
+
 ## 0.8.1 (22/12/2026)
 
 ### Novidades

@@ -4,6 +4,21 @@
     <title>Seth</title>
     <!-- items -->
     <item>
+      <title>Seth 0.8.2</title>
+      <pubDate>Wed, 23 Dec 2026 12:20:37 +0000</pubDate>
+      <sparkle:version>202612230919</sparkle:version>
+      <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Seth 0.8.2</h3>
+<h3>Correções</h3>
+<ul>
+<li><b>Pareamento com o iPhone:</b> o código de seis dígitos não passa mais pela rede. O Mac e o iPhone provam um ao outro que o conhecem, e quem interceptar a conexão não consegue parear. Um código errado faz o Mac mostrar outro, e depois de cinco tentativas o pareamento fecha. Na 0.8.0 e na 0.8.1, alguém que interceptasse a rede durante o pareamento poderia capturar o código.</li>
+<li><b>Conexão com o iPhone:</b> cada conexão usa chaves próprias, descartadas quando ela termina. Quem gravar o tráfego e depois obtiver o segredo do pareamento não consegue abrir a gravação.</li>
+<li><b>iPhones já pareados:</b> continuam valendo depois que os dois apps são atualizados. O recurso depende do Seth 2.0 para iPhone, que ainda não está na App Store. O protocolo está descrito em [getseth.app/docs/seth-link](https://getseth.app/docs/seth-link/).</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/SalomaoChodraui/seth/releases/download/v0.8.2/Seth-0.8.2.zip" type="application/octet-stream" sparkle:edSignature="un/dw8qv4WVhuxk1MIJiOpwljVhOlZ+vUjVm0s7ZaA9+qadUrGKfhqZCp+fmQQOH6U90qe2fv+VIoHPYipMQAQ==" length="13856560"/>
+    </item>
+    <item>
       <title>Seth 0.8.1</title>
       <pubDate>Tue, 22 Dec 2026 16:48:04 +0000</pubDate>
       <sparkle:version>202612221346</sparkle:version>

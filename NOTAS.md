@@ -1,5 +1,24 @@
 # Notas de cada versão
 
+## 0.8.3 (25/12/2026)
+
+### Novidades
+- **Como os exames abrem:** em Ajustes > Geral, Abrir dividido em 2 quadros mostra lado a lado as duas séries com mais imagens, sem contar os localizadores, e Expandir a janela para ocupar o monitor usa toda a área livre da tela. As duas opções vêm desligadas e podem ser usadas juntas. Um exame com uma só série para ler abre em um quadro.
+- **Divisão por modalidade:** Configurar por Modalidade… (⌥⇧⌘M) define a divisão de cada modalidade, como 3 lado a lado em CT e 1 quadro em CR. Ela vale no lugar da opção geral. Um exame que você já leu abre como ficou, e uma série, um achado ou um exame anterior escolhido na lista abre direto; Abrir do Início (⌥⌘R) aplica a divisão escolhida.
+- **RM Enhanced (vários cortes em um só arquivo):** as distâncias saem em mm e as áreas em mm² ou cm², as linhas de referência aparecem, os cortes rolam na ordem da anatomia, e MPR, 3D, Lesão e o alinhamento com o exame anterior funcionam. Antes, o Seth não lia o espaçamento e a posição de cada corte nesse formato, e as medidas saíam em pixels. As distâncias, áreas e ângulos que você já tinha medido são recalculados com a escala do arquivo quando o exame abre. Nas séries em que você calibrou a escala à mão, os valores ficam como estavam na lista de achados. Ferro e gordura no fígado ainda não lê esse formato.
+
+### Correções
+- **Medidas que sumiam ao sair do Seth:** quem fechava um exame, abria de novo, media e saía do app podia perder a medida e o ponto onde parou. A janela fechada guardava uma cópia antiga do exame e gravava essa cópia na saída.
+- **Séries com várias fases ou ecos:** MPR, 3D, Lesão e escore de cálcio usam a fase que está na tela. Antes usavam sempre a primeira. O escore pinta e soma só a fase em que você começou. A fase vem do que cada arquivo informa, inclusive o número da aquisição, também quando uma cobre menos cortes que a outra ou quando a ordem muda de um corte para outro. Quando nada no arquivo identifica a fase, vale a ordem das imagens em cada posição. Se as informações se contradizem ou não bastam, como quando imagens diferentes ocupam a mesma posição sem nada que as identifique, ou se algum arquivo não pôde ser lido para conferir, o Seth não reformata a série e diz o motivo. Alinhar Anteriores Automaticamente, em Ajustes > Beta, não vale para séries com mais de uma imagem na mesma posição, que continuam alinhadas pela posição.
+- **Séries com corte faltando, distâncias irregulares ou gantry inclinado:** MPR, 3D, Lesão e escore de cálcio não abrem nessas séries, e o Seth diz o motivo. Isso inclui uma série que junta duas espessuras, mesmo próximas, como 2,5 e 3 mm, uma em que os cortes mudam de lugar para o lado, e uma em que algum arquivo não pôde ser lido. Antes elas abriam com os cortes encostados: uma régua sobre a falha saía menor, e uma lesão ou calcificação podia se juntar a outra. Na TC com gantry inclinado, em que cada corte fica deslocado para o lado em relação ao anterior, um clique da ferramenta Lesão no fundo podia medir uma lesão vizinha. As imagens continuam abrindo normalmente, com medidas no próprio corte.
+- **Imagens vistas:** quando uma série recebe novas imagens ou muda de ordem, as marcas continuam nas imagens que você viu, também com o exame aberto em duas janelas.
+- **Escala do MPR e do 3D:** o Seth não reformata uma série sem o tamanho do pixel, ou com tamanhos diferentes entre as imagens, e diz o motivo. Antes supunha 1 mm por pixel ou usava o tamanho da primeira imagem.
+- **Rolagem sincronizada:** duas séries do mesmo plano gravadas em sentidos opostos rolam juntas no mesmo ponto do paciente.
+- **Reabrir um exame dividido:** se uma das séries não existe mais, as outras abrem na imagem em que você parou.
+- **Subtração:** numa série com vários arquivos de vários quadros, cada arquivo usa a própria máscara e a própria janela. Um arquivo danificado não impede a subtração dos outros.
+- **Copiar e colar medidas:** uma medida colada em outro exame ou em uma imagem calibrada à mão mantém o tamanho em mm.
+- **Arquivos danificados:** uma posição de corte inválida não fecha mais o app.
+
 ## 0.8.2 (23/12/2026)
 
 ### Correções

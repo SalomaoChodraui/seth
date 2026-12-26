@@ -1,5 +1,22 @@
 # Notas de cada versão
 
+## 0.8.4 (25/12/2026)
+
+### Novidades
+- **Exportar Vídeo:** Arquivo > Exportar Vídeo… (⌘E) grava séries do exame como vídeo MP4, para mandar pelo WhatsApp ou guardar. O comando também está no botão direito, na lista de exames e na imagem.
+  - Marque as séries e corte o trecho de cada uma arrastando as pontas da faixa de miniaturas. A barra de espaço toca a prévia.
+  - Escolha o sentido, da cabeça aos pés ou dos pés à cabeça, e use o mesmo em todas as séries.
+  - O texto sobre as imagens e o nome do arquivo saem sem o nome e o ID do paciente. Uma descrição de exame ou de série que repete o nome ou o ID também fica de fora. Se o nome ou o ID foi digitado de outro jeito na descrição, o Seth pode não reconhecer: confira a prévia e o nome do arquivo. Também dá para mostrar tudo ou nada. Um nome gravado dentro da própria imagem, comum em ultrassom, continua lá, e o Seth avisa na janela de exportação e com o vídeo pronto quando o arquivo indica esse risco.
+  - Escolha 5, 10, 15 ou 20 imagens por segundo, um vídeo com todas as séries ou um por série, e a qualidade: HD, indicada para o WhatsApp, ou Ultra HD (4K). Um cine fica na velocidade gravada no exame.
+  - Com o vídeo pronto, arraste para a conversa, copie, compartilhe ou salve numa pasta.
+  - Medidas, MPR, 3D e subtração não entram no vídeo.
+
+### Correções
+- **Séries com duas fases misturadas:** MPR, 3D, Lesão e escore de cálcio deixam de abrir em mais três tipos de série, e o Seth diz o motivo. São as séries em que a ordem das fases troca de um corte para outro, as que alternam duas aquisições com cortes que se sobrepõem ou sem espessura informada nos arquivos, e as que têm fases curtas intercaladas. Antes elas abriam com imagens de fases diferentes no mesmo volume. As imagens continuam abrindo normalmente.
+- **Dixon e difusão:** água e gordura, magnitude e fase, e direções de difusão gravadas na mesma série são separadas no MPR, no 3D, na Lesão e no escore de cálcio, pelo que cada arquivo informa.
+- **Arquivo trocado de lugar:** quando um disco volta com outra imagem no mesmo caminho, o Seth deixa de mostrá-la e de usá-la no MPR no lugar da original.
+- **Abrir por Modalidade:** o nome da divisão aparece inteiro na lista, como em "3 Lado a Lado".
+
 ## 0.8.3 (25/12/2026)
 
 ### Novidades

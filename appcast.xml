@@ -4,6 +4,32 @@
     <title>Seth</title>
     <!-- items -->
     <item>
+      <title>Seth 0.8.4</title>
+      <pubDate>Sat, 26 Dec 2026 00:22:07 +0000</pubDate>
+      <sparkle:version>202612252121</sparkle:version>
+      <sparkle:shortVersionString>0.8.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Seth 0.8.4</h3>
+<h3>Novidades</h3>
+<ul>
+<li><b>Exportar Vídeo:</b> Arquivo > Exportar Vídeo… (⌘E) grava séries do exame como vídeo MP4, para mandar pelo WhatsApp ou guardar. O comando também está no botão direito, na lista de exames e na imagem.</li>
+<li>Marque as séries e corte o trecho de cada uma arrastando as pontas da faixa de miniaturas. A barra de espaço toca a prévia.</li>
+<li>Escolha o sentido, da cabeça aos pés ou dos pés à cabeça, e use o mesmo em todas as séries.</li>
+<li>O texto sobre as imagens e o nome do arquivo saem sem o nome e o ID do paciente. Uma descrição de exame ou de série que repete o nome ou o ID também fica de fora. Se o nome ou o ID foi digitado de outro jeito na descrição, o Seth pode não reconhecer: confira a prévia e o nome do arquivo. Também dá para mostrar tudo ou nada. Um nome gravado dentro da própria imagem, comum em ultrassom, continua lá, e o Seth avisa na janela de exportação e com o vídeo pronto quando o arquivo indica esse risco.</li>
+<li>Escolha 5, 10, 15 ou 20 imagens por segundo, um vídeo com todas as séries ou um por série, e a qualidade: HD, indicada para o WhatsApp, ou Ultra HD (4K). Um cine fica na velocidade gravada no exame.</li>
+<li>Com o vídeo pronto, arraste para a conversa, copie, compartilhe ou salve numa pasta.</li>
+<li>Medidas, MPR, 3D e subtração não entram no vídeo.</li>
+</ul>
+<h3>Correções</h3>
+<ul>
+<li><b>Séries com duas fases misturadas:</b> MPR, 3D, Lesão e escore de cálcio deixam de abrir em mais três tipos de série, e o Seth diz o motivo. São as séries em que a ordem das fases troca de um corte para outro, as que alternam duas aquisições com cortes que se sobrepõem ou sem espessura informada nos arquivos, e as que têm fases curtas intercaladas. Antes elas abriam com imagens de fases diferentes no mesmo volume. As imagens continuam abrindo normalmente.</li>
+<li><b>Dixon e difusão:</b> água e gordura, magnitude e fase, e direções de difusão gravadas na mesma série são separadas no MPR, no 3D, na Lesão e no escore de cálcio, pelo que cada arquivo informa.</li>
+<li><b>Arquivo trocado de lugar:</b> quando um disco volta com outra imagem no mesmo caminho, o Seth deixa de mostrá-la e de usá-la no MPR no lugar da original.</li>
+<li><b>Abrir por Modalidade:</b> o nome da divisão aparece inteiro na lista, como em "3 Lado a Lado".</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/SalomaoChodraui/seth/releases/download/v0.8.4/Seth-0.8.4.zip" type="application/octet-stream" sparkle:edSignature="HzpkxRybKJaw7m09tj+Y4oxBlwTHNRtw3ofGeVZG+1LGJV405Ymk/qbhu+ydpRoO4K3QnFM6ytHOAF5DtoaWAw==" length="15541059"/>
+    </item>
+    <item>
       <title>Seth 0.8.3</title>
       <pubDate>Fri, 25 Dec 2026 09:28:54 +0000</pubDate>
       <sparkle:version>202612250627</sparkle:version>

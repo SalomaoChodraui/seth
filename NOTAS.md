@@ -1,5 +1,22 @@
 # Notas de cada versão
 
+## 0.8.5 (27/12/2026)
+
+### Novidades
+- **RM Enhanced:** o Seth separa as fases, os ecos e as imagens de magnitude e fase pelo que o arquivo informa em cada quadro, inclusive o percentual do ciclo cardíaco e do respiratório. O MPR monta uma fase por vez. Quando as informações do arquivo se contradizem, ele não abre, e o Seth diz o motivo. Cada quadro usa a própria escala de valores.
+- **Imagens de pixel não quadrado** aparecem na proporção do paciente, também na prévia do Finder. As medidas em mm já usavam a escala de cada direção, e agora a forma na tela corresponde a elas.
+- **Séries grandes:** uma série com milhares de imagens abre mais rápido, e um cine em H.264 roda para trás sem demora entre os quadros.
+
+### Correções
+- **Calibrar Escala:** a lista de achados e o texto copiado usam a escala calibrada enquanto a janela está aberta. O exame guarda a medida na escala do arquivo.
+- **Medidas guardadas até a 0.8.4 com escala feita à mão:** na primeira abertura do exame, o Seth mede de novo com a escala do arquivo e mostra o valor antigo na lista como leitura anterior. O texto copiado leva só o valor atual. Confira essas medidas antes de usar um valor copiado de uma versão antiga.
+- **Ferro e gordura no fígado:** o círculo é medido em mm também em imagens de pixel não quadrado.
+- **MPR:** a série escolhida enquanto o MPR é montado continua na tela.
+- **Trigger Time inválido:** um arquivo cujo tempo de disparo não é um número deixa de esconder que a série tem duas fases.
+
+### Limite conhecido
+- **Cine de RM incompleto:** quando faltam imagens e a duração do batimento muda de um corte para outro, em casos raros o MPR e a comparação vinculada ainda juntam duas fases. Isso já acontecia na 0.8.4, e a 0.8.5 recusa muitas das séries em que acontecia. Em um cine curto, de cinco a oito fases, com atrasos que oscilam alguns ms, o MPR pode recusar uma série completa.
+
 ## 0.8.4 (25/12/2026)
 
 ### Novidades

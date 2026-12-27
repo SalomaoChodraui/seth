@@ -4,6 +4,33 @@
     <title>Seth</title>
     <!-- items -->
     <item>
+      <title>Seth 0.8.5</title>
+      <pubDate>Sun, 27 Dec 2026 11:12:02 +0000</pubDate>
+      <sparkle:version>202612270810</sparkle:version>
+      <sparkle:shortVersionString>0.8.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Seth 0.8.5</h3>
+<h3>Novidades</h3>
+<ul>
+<li><b>RM Enhanced:</b> o Seth separa as fases, os ecos e as imagens de magnitude e fase pelo que o arquivo informa em cada quadro, inclusive o percentual do ciclo cardíaco e do respiratório. O MPR monta uma fase por vez. Quando as informações do arquivo se contradizem, ele não abre, e o Seth diz o motivo. Cada quadro usa a própria escala de valores.</li>
+<li><b>Imagens de pixel não quadrado</b> aparecem na proporção do paciente, também na prévia do Finder. As medidas em mm já usavam a escala de cada direção, e agora a forma na tela corresponde a elas.</li>
+<li><b>Séries grandes:</b> uma série com milhares de imagens abre mais rápido, e um cine em H.264 roda para trás sem demora entre os quadros.</li>
+</ul>
+<h3>Correções</h3>
+<ul>
+<li><b>Calibrar Escala:</b> a lista de achados e o texto copiado usam a escala calibrada enquanto a janela está aberta. O exame guarda a medida na escala do arquivo.</li>
+<li><b>Medidas guardadas até a 0.8.4 com escala feita à mão:</b> na primeira abertura do exame, o Seth mede de novo com a escala do arquivo e mostra o valor antigo na lista como leitura anterior. O texto copiado leva só o valor atual. Confira essas medidas antes de usar um valor copiado de uma versão antiga.</li>
+<li><b>Ferro e gordura no fígado:</b> o círculo é medido em mm também em imagens de pixel não quadrado.</li>
+<li><b>MPR:</b> a série escolhida enquanto o MPR é montado continua na tela.</li>
+<li><b>Trigger Time inválido:</b> um arquivo cujo tempo de disparo não é um número deixa de esconder que a série tem duas fases.</li>
+</ul>
+<h3>Limite conhecido</h3>
+<ul>
+<li><b>Cine de RM incompleto:</b> quando faltam imagens e a duração do batimento muda de um corte para outro, em casos raros o MPR e a comparação vinculada ainda juntam duas fases. Isso já acontecia na 0.8.4, e a 0.8.5 recusa muitas das séries em que acontecia. Em um cine curto, de cinco a oito fases, com atrasos que oscilam alguns ms, o MPR pode recusar uma série completa.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/SalomaoChodraui/seth/releases/download/v0.8.5/Seth-0.8.5.zip" type="application/octet-stream" sparkle:edSignature="FxmjIjdA0FnEYMSsJ341cW83KJYnYfP/AV1SKJs/pMU7uNtViccPYLpSnpq2LGvLxipXbDyfOv6PJveVMSbABg==" length="16274555"/>
+    </item>
+    <item>
       <title>Seth 0.8.4</title>
       <pubDate>Sat, 26 Dec 2026 00:22:07 +0000</pubDate>
       <sparkle:version>202612252121</sparkle:version>

@@ -1,5 +1,20 @@
 # Notas de cada versão
 
+## 0.8.6 (27/12/2026)
+
+### Novidades
+- **Gravar Narração:** ⇧⌘N, ou Arquivo > Gravar Narração, grava a sua voz enquanto você usa o exame. O vídeo mostra a imagem ativa com zoom, janela, medidas, MPR e uma seta no lugar do ponteiro. Ao parar, ouça, corte o começo e o fim e exporte um MP4 para mandar na conversa.
+- **O que fica fora da narração:** nome, ID e descrições do exame não aparecem no texto sobre a imagem nem no nome do arquivo. O Seth não tira um nome dito em voz alta, nem um que está dentro da própria imagem. O áudio fica no Mac até você enviar o vídeo.
+
+### Correções
+- **Exportar Vídeo:** a janela não pisca mais quando as imagens passam na prévia.
+- **Cine de RM incompleto:** o MPR e a comparação vinculada recusam mais séries em que faltam imagens e o batimento muda de um corte para outro, em vez de juntar duas fases.
+- **RM Enhanced:** quando o arquivo numera os percentuais do ciclo cardíaco, dois números diferentes contam como duas fases.
+
+### Limites conhecidos
+- **Cine de RM incompleto:** em casos raros, sobretudo sem os percentuais do ciclo cardíaco, o MPR e a comparação vinculada ainda juntam duas fases. Alguns cines completos com atrasos que oscilam vários ms são recusados no MPR.
+- **Narração:** a visualização 3D e a comparação lado a lado não são gravadas.
+
 ## 0.8.5 (27/12/2026)
 
 ### Novidades

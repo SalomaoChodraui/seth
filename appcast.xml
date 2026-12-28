@@ -4,6 +4,31 @@
     <title>Seth</title>
     <!-- items -->
     <item>
+      <title>Seth 0.8.6</title>
+      <pubDate>Mon, 28 Dec 2026 00:29:12 +0000</pubDate>
+      <sparkle:version>202612272127</sparkle:version>
+      <sparkle:shortVersionString>0.8.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Seth 0.8.6</h3>
+<h3>Novidades</h3>
+<ul>
+<li><b>Gravar Narração:</b> ⇧⌘N, ou Arquivo > Gravar Narração, grava a sua voz enquanto você usa o exame. O vídeo mostra a imagem ativa com zoom, janela, medidas, MPR e uma seta no lugar do ponteiro. Ao parar, ouça, corte o começo e o fim e exporte um MP4 para mandar na conversa.</li>
+<li><b>O que fica fora da narração:</b> nome, ID e descrições do exame não aparecem no texto sobre a imagem nem no nome do arquivo. O Seth não tira um nome dito em voz alta, nem um que está dentro da própria imagem. O áudio fica no Mac até você enviar o vídeo.</li>
+</ul>
+<h3>Correções</h3>
+<ul>
+<li><b>Exportar Vídeo:</b> a janela não pisca mais quando as imagens passam na prévia.</li>
+<li><b>Cine de RM incompleto:</b> o MPR e a comparação vinculada recusam mais séries em que faltam imagens e o batimento muda de um corte para outro, em vez de juntar duas fases.</li>
+<li><b>RM Enhanced:</b> quando o arquivo numera os percentuais do ciclo cardíaco, dois números diferentes contam como duas fases.</li>
+</ul>
+<h3>Limites conhecidos</h3>
+<ul>
+<li><b>Cine de RM incompleto:</b> em casos raros, sobretudo sem os percentuais do ciclo cardíaco, o MPR e a comparação vinculada ainda juntam duas fases. Alguns cines completos com atrasos que oscilam vários ms são recusados no MPR.</li>
+<li><b>Narração:</b> a visualização 3D e a comparação lado a lado não são gravadas.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/SalomaoChodraui/seth/releases/download/v0.8.6/Seth-0.8.6.zip" type="application/octet-stream" sparkle:edSignature="V1bzPOuyzQ/WbDsJbtiT98ipHo9d6abSWrYjd+H0x+nYrPoOW7JRsAn8OsqoIDmzPWhIpNokOV+mIqgNTqXGAA==" length="16924184"/>
+    </item>
+    <item>
       <title>Seth 0.8.5</title>
       <pubDate>Sun, 27 Dec 2026 11:12:02 +0000</pubDate>
       <sparkle:version>202612270810</sparkle:version>

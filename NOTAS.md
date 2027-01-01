@@ -1,5 +1,22 @@
 # Notas de cada versão
 
+## 0.9.0 (01/01/2027)
+
+### Novidades
+- **Isolar Vasos:** numa TOF de crânio ou numa angio-TC de qualquer região, o botão Isolar Vasos, na barra do 3D (⌥⌘V), mostra só as artérias. Pele, osso, órgãos e veias somem. O Seth reconhece cada estrutura pela anatomia, então o osso sai mesmo onde tem a mesma densidade do contraste. O mesmo botão mostra tudo de novo. Precisa de um Mac com Apple Silicon.
+- **Pacote Vasos:** no primeiro clique em Isolar Vasos, o Seth oferece baixar um pacote de 84 MB. Depois disso o recurso funciona sem internet, e essas séries já abrem no 3D só com as artérias. Ajustes > Beta também liga e desliga o recurso. Desligar apaga o pacote.
+- **Modos do 3D:** Ossos, Angio, Músculos, Pele e Pulmão têm cor, brilho e sombra próprios, e Angio MIP faz a projeção de intensidade máxima. Na RM, os modos são Ressonância, Angio RM e Angio MIP. O botão com a paleta (⌥⇧⌘0) abre um painel com o próprio exame em cada modo, e ⌥⇧⌘ com 1 a 8 troca direto.
+- **Angio Cerebral:** um modo do 3D que mostra os vasos de dentro do crânio, sem osso nem couro cabeludo, na TC e na RM. Funciona sem o Pacote Vasos, também em Mac com Intel.
+- **Mover no 3D:** a ferramenta Mover (Z) arrasta o volume, e ⌘ + arrastar move com qualquer ferramenta. O zoom mantém no lugar o ponto sob o ponteiro.
+- **Tesoura:** um controle no canto da imagem escolhe Remover Dentro, Remover Fora ou Restaurar Dentro. X alterna entre dentro e fora, mesmo no meio do traço, e a parte que vai sair fica escura enquanto você desenha.
+- **TC sem a mesa:** o 3D esconde a mesa, o apoio de cabeça, a roupa e os fios do monitor. O modo Pele mostra tudo.
+- **Outra série no 3D:** um clique em outra série na faixa segue no 3D com ela. Antes, o 3D continuava na série antiga.
+- **Botão do MPR:** o ícone mostra três planos cruzados.
+
+### Limites conhecidos
+- **Isolar Vasos:** ramos muito finos na superfície do cérebro podem sumir, mais ainda com contraste fraco. A raiz da aorta aparece irregular junto do coração, e em algumas TOFs sobra um pedaço de artéria do couro cabeludo. Onde o contraste muito denso de uma veia escurece a artéria ao lado, como na saída do arco da aorta, a artéria aparece interrompida. Confira nos cortes.
+- **Angio Cerebral:** um vaso ou aneurisma pequeno encostado na base do crânio pode aparecer cortado, e com contraste muito forte sobra osso na base. Confira nos cortes.
+
 ## 0.8.6 (27/12/2026)
 
 ### Novidades

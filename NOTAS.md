@@ -1,5 +1,23 @@
 # Notas de cada versão
 
+## 0.9.1 (01/01/2027)
+
+### Novidades
+- **Microfone na barra:** um botão de microfone, ao lado de Reproduzir na barra do visualizador, começa a gravar a narração e, durante a gravação, vira o botão de parar. Uma janela grava por vez, e o microfone das outras fica apagado até ela terminar. No 3D o botão sai da barra. ⇧⌘N e Arquivo > Gravar Narração continuam iguais.
+
+### Correções
+- **Barra do 3D em janela estreita:** às vezes as ferramentas do 3D iam todas para o menu », mesmo com espaço na barra. Agora as que cabem ficam à vista.
+
+### Novo desde a 0.9.0
+- **Isolar Vasos:** numa TOF de crânio ou numa angio-TC de qualquer região, o botão Isolar Vasos, na barra do 3D (⌥⌘V), mostra só as artérias. No primeiro clique, o Seth oferece baixar um pacote de 84 MB, e depois funciona sem internet. Precisa de um Mac com Apple Silicon.
+- **Modos do 3D:** Ossos, Angio, Angio Cerebral, Angio MIP, Músculos, Pele e Pulmão. O botão com a paleta (⌥⇧⌘0) mostra o próprio exame em cada modo.
+- **Mover e Tesoura no 3D:** a ferramenta Mover (Z), ou ⌘ + arrastar, move o volume. Na Tesoura, X alterna entre remover dentro e remover fora.
+- **TC sem a mesa:** o 3D esconde a mesa, o apoio de cabeça, a roupa e os fios do monitor. O modo Pele mostra tudo.
+
+### Limites conhecidos
+- **Narração:** a visualização 3D e a comparação lado a lado não são gravadas.
+- **Isolar Vasos e Angio Cerebral:** ramos muito finos podem sumir, e uma artéria encostada no osso ou ao lado de uma veia muito densa pode aparecer cortada. Confira nos cortes.
+
 ## 0.9.0 (01/01/2027)
 
 ### Novidades

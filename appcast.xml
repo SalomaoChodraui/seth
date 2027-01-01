@@ -4,6 +4,35 @@
     <title>Seth</title>
     <!-- items -->
     <item>
+      <title>Seth 0.9.1</title>
+      <pubDate>Fri, 01 Jan 2027 05:14:58 +0000</pubDate>
+      <sparkle:version>202701010213</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Seth 0.9.1</h3>
+<h3>Novidades</h3>
+<ul>
+<li><b>Microfone na barra:</b> um botão de microfone, ao lado de Reproduzir na barra do visualizador, começa a gravar a narração e, durante a gravação, vira o botão de parar. Uma janela grava por vez, e o microfone das outras fica apagado até ela terminar. No 3D o botão sai da barra. ⇧⌘N e Arquivo > Gravar Narração continuam iguais.</li>
+</ul>
+<h3>Correções</h3>
+<ul>
+<li><b>Barra do 3D em janela estreita:</b> às vezes as ferramentas do 3D iam todas para o menu », mesmo com espaço na barra. Agora as que cabem ficam à vista.</li>
+</ul>
+<h3>Novo desde a 0.9.0</h3>
+<ul>
+<li><b>Isolar Vasos:</b> numa TOF de crânio ou numa angio-TC de qualquer região, o botão Isolar Vasos, na barra do 3D (⌥⌘V), mostra só as artérias. No primeiro clique, o Seth oferece baixar um pacote de 84 MB, e depois funciona sem internet. Precisa de um Mac com Apple Silicon.</li>
+<li><b>Modos do 3D:</b> Ossos, Angio, Angio Cerebral, Angio MIP, Músculos, Pele e Pulmão. O botão com a paleta (⌥⇧⌘0) mostra o próprio exame em cada modo.</li>
+<li><b>Mover e Tesoura no 3D:</b> a ferramenta Mover (Z), ou ⌘ + arrastar, move o volume. Na Tesoura, X alterna entre remover dentro e remover fora.</li>
+<li><b>TC sem a mesa:</b> o 3D esconde a mesa, o apoio de cabeça, a roupa e os fios do monitor. O modo Pele mostra tudo.</li>
+</ul>
+<h3>Limites conhecidos</h3>
+<ul>
+<li><b>Narração:</b> a visualização 3D e a comparação lado a lado não são gravadas.</li>
+<li><b>Isolar Vasos e Angio Cerebral:</b> ramos muito finos podem sumir, e uma artéria encostada no osso ou ao lado de uma veia muito densa pode aparecer cortada. Confira nos cortes.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/SalomaoChodraui/seth/releases/download/v0.9.1/Seth-0.9.1.zip" type="application/octet-stream" sparkle:edSignature="CxGG1yMdlevp1U7Za2iMYjmqZqB8gWhWBbJDvdX8mdIUaMbnjQznrvbGmBbLtc8v8TwVKqYf7VeXddBU2JWqBA==" length="17860793"/>
+    </item>
+    <item>
       <title>Seth 0.9.0</title>
       <pubDate>Fri, 01 Jan 2027 04:21:03 +0000</pubDate>
       <sparkle:version>202701010119</sparkle:version>
